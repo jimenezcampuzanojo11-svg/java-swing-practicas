@@ -36,4 +36,5 @@ El repositorio está organizado con archivos numerados de forma cronológica par
      Visita mi repositorio de MySQL para ver cómo gestiono y estructuro bases de datos relacionales.
 *   ☕ [Java Básico](https://github.com/jimenezcampuzanojo11-svg/fundamentos-y-logica-java):
     Explora mis primeros programas y algoritmos en Java antes de pasar a las interfaces gráficas.
-*   🏢 [Proyecto Final: Sistema Coca-Cola](https://github.com/jimenezcampuzanojo11-svg/sistema-coca-cola):                      Aplicación de escritorio completa para el control vacacional de empleados basada en el curso de Ernesto.
+*   🏢 [Proyecto Final: Sistema Coca-Cola](https://github.com/jimenezcampuzanojo11-svg/sistema-coca-cola):                       Aplicación de escritorio completa para el control vacacional de empleados basada en el curso de Ernesto.
+*   🌐 [Prácticas de HTML y CSS](https://github.com/jimenezcampuzanojo11-svg/html-css-practicas): Colección de 19 ejercicios     de maquetación y diseño web en HTML5 y CSS3 desarrollados en IntelliJ IDEA.
